@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="image/logo.png">
+  <title>SMA Negeri 1 Laguboti</title>
+  <meta name="description" content="Website informasi SMA Negeri 1 Laguboti: profil, program, informasi, dan galeri.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="FOLDER_INTRO/intro.css">
+  <link rel="stylesheet" href="FOLDER_BERANDA/beranda.css">
+  <link rel="stylesheet" href="MOBILE_LOOK/responsive.css">
+</head>
+
+  <header class="header" id="header">
+    <div class="header__isi">
+
+      <a class="logo" href="index.html">
+        <img class="logo__gambar" src="image/logo.png" alt="Logo SMA Negeri 1 Laguboti">
+        <span class="logo__teks">SMANSALA</span>
+      </a>
+
+      <button class="menu-tombol" id="menuTombol" aria-expanded="false" aria-controls="menu">Menu</button>
+
+      <nav class="nav" id="menu" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html" aria-current="page">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="informasi.html">Informasi</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="berita.html">Berita</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="utama">
+
+    <!-- BERANDA: hero foto sekolah + pencarian -->
+    <section class="hero" id="beranda" aria-labelledby="judul-beranda">
+      <img src="image/Latar.jpg" alt="Gedung SMA Negeri 1 Laguboti">
+      <div class="hero__isi">
+        <h1 id="judul-beranda">SMA Negeri 1 Laguboti</h1>
+        <p class="cari__pesan" id="pesanCari" role="status"></p>
+      </div>
+      <div class="ulos" aria-hidden="true"></div>
+    </section>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

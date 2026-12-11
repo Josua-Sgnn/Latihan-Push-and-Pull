@@ -1,0 +1,116 @@
+/* ===== Hero (foto sekolah) ===== */
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 6rem 1rem 3rem;
+  color: var(--putih);
+  background: var(--biru);
+  /* cadangan jika foto belum ada */
+  overflow: hidden;
+}
+
+/* Foto penuh layar di belakang teks */
+.hero img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(rgba(10, 25, 45, .45), rgba(10, 25, 45, .6));
+}
+
+.hero__isi {
+  position: relative;
+  z-index: 2;
+  max-width: 56rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hero h1 {
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  font-weight: 800;
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  letter-spacing: .01em;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, .5);
+}
+
+.cari {
+  display: flex;
+  background: var(--putih);
+  border-radius: 999px;
+  padding: .35rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .3);
+}
+
+.cari input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  padding: .6rem 1rem;
+  color: var(--tinta);
+}
+
+.cari input:focus-visible {
+  outline: none;
+}
+
+.cari:focus-within {
+  outline: 3px solid var(--kuning);
+  outline-offset: 2px;
+}
+
+.cari button {
+  font: inherit;
+  font-weight: 700;
+  padding: .6rem 1.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--kuning);
+  color: var(--tinta);
+  cursor: pointer;
+}
+
+.cari button:hover {
+  filter: brightness(.95);
+}
+
+.cari__pesan {
+  min-height: 1.6rem;
+  margin-top: .6rem;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, .6);
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+/* Beranda: hanya gambar sekolah, satu layar penuh */
+.beranda .hero { height: 100vh; height: 100dvh; min-height: 100vh; min-height: 100dvh; }
+
+@media (min-width: 48rem) {
+  .hero h1 {
+    font-size: 3.4rem;
+  }
+}
