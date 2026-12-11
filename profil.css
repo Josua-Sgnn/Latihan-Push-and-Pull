@@ -1,0 +1,42 @@
+/* PROFIL SEKOLAH */
+.profil {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.foto {
+    width: 100%;
+    margin: 0;
+}
+
+.foto img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.teks {
+    width: 100%;
+}
+
+.teks h3 {
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+.teks p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.teks ul {
+    padding-left: 22px;
+}
+
+.teks li {
+    line-height: 1.6;
+    margin-bottom: 4px;
+}

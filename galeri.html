@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="image/logo.png">
+  <title>Galeri - SMA Negeri 1 Laguboti</title>
+  <meta name="description" content="Website informasi SMA Negeri 1 Laguboti: profil, program, informasi, dan galeri.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="FOLDER_GALERI/galeri.css">
+  <link rel="stylesheet" href="MOBILE_LOOK/responsive.css">
+</head>
+
+<body class="halaman">
+  <div class="galeri-pop" id="galeriPop" hidden>
+    <div class="galeri-pop__isi" role="dialog" aria-modal="true" aria-label="Gambar galeri">
+      <button class="galeri-pop__tutup" id="galeriTutup" type="button" aria-label="Tutup gambar">
+        &times;
+      </button>
+      <img class="galeri-pop__gambar" id="galeriGambar" src="" alt="">
+      <p class="galeri-pop__caption" id="galeriCaption"></p>
+    </div>
+  </div>
+
+  <a class="lompat" href="#utama">Lewati ke konten</a>
+
+
+  <header class="header header--solid" id="header">
+    <div class="header__isi">
+
+      <a class="logo" href="index.html">
+        <img class="logo__gambar" src="image/logo.png" alt="Logo SMA Negeri 1 Laguboti">
+        <span class="logo__teks">SMANSALA</span>
+      </a>
+
+      <button class="menu-tombol" id="menuTombol" aria-expanded="false" aria-controls="menu">Menu</button>
+
+      <nav class="nav" id="menu" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="informasi.html">Informasi</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="galeri.html" aria-current="page">Galeri</a></li>
+          <li><a href="berita.html">Berita</a></li>
+        </ul>
+      </nav>
+
+      
+    </div>
+  </header>
+
+  <main id="utama">
+    <section class="seksi seksi--abu" id="galeri" aria-labelledby="judul-galeri">
+      <h2 id="judul-galeri">Galeri</h2>
+      <div class="galeri">
+        <figure class="foto"><img src="image/Liga 1.jpg" alt="Dokumentasi " width="150" height="150"></figure>
+        <figure class="foto"><img src="image/Liga 2.jpg" alt="Dokumentasi " width="150" height="150"></figure>
+        <figure class="foto"><img src="image/Liga 3.jpg" alt="Dokumentasi " width="150" height="150"></figure>
+        <figure class="foto"><img src="image/Liga 4.jpg" alt="Dokumentasi " width="150" height="150"></figure>
+        <figure class="foto"><img src="image/LIga 5.jpg" alt="Dokumentasi " width="150" height="150"></figure>
+        <figure class="foto"><img src="image/Liga 6.jpg" alt="Dokumentasi " width="150" height="150"></figure>
+        <figure class="foto"><img src="image/Kontras.jpg" alt="Dokumentasi" width="150" height="150"></figure>
+        <figure class="foto"><img src="image/karate L .jpg" alt="Dokumentasi" width="150" height="150"></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="ulos" aria-hidden="true"></div>
+    <p>&copy; 2026 SMA Negeri 1 Laguboti. Dibuat oleh Ringgas Team.</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="FOLDER_GALERI/galeri.js"></script>
+</body>
+
+</html>
