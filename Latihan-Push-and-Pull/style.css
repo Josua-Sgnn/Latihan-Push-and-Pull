@@ -1,0 +1,257 @@
+/* ===== Variabel warna & dasar ===== */
+:root {
+  --tinta: #1c2430;
+  --biru: #1d3557;
+  --merah: #a82a24;
+  /* terinspirasi warna ulos Batak */
+  --abu: #eef1f4;
+  --garis: #c9d0d8;
+  --putih: #ffffff;
+  --kuning: #f5b400;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--tinta);
+  background: var(--putih);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--merah);
+  outline-offset: 2px;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+.lompat {
+  position: absolute;
+  left: -999px;
+}
+
+.lompat:focus {
+  left: 1rem;
+  top: 1rem;
+  background: var(--putih);
+  padding: .5rem 1rem;
+  z-index: 20;
+}
+
+/* ===== Header & navigasi (Flexbox) ===== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  color: var(--putih);
+  transition: background .25s;
+}
+
+.header--solid {
+  background: var(--biru);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+
+.header__isi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .7rem 1rem;
+  max-width: 76rem;
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: .04em;
+  font-size: 1.4rem;
+  color: var(--putih);
+}
+
+.logo__gambar {
+  height: 2.8rem;
+  width: auto;
+  display: block;
+}
+
+.logo__kotak {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 2px solid var(--putih);
+  border-radius: 6px;
+  font-size: .7rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.menu-tombol {
+  font: inherit;
+  padding: .4rem .9rem;
+  background: rgba(0, 0, 0, .35);
+  color: var(--putih);
+  border: 2px solid var(--putih);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nav {
+  display: none;
+  width: 100%;
+  background: rgba(15, 30, 50, .92);
+  border-radius: 6px;
+}
+
+.nav--buka {
+  display: block;
+}
+
+.nav ul {
+  list-style: none;
+  padding: .4rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav a {
+  display: block;
+  padding: .7rem .9rem;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: .9rem;
+  letter-spacing: .03em;
+  border-radius: 6px;
+}
+
+.nav a:hover {
+  background: rgba(255, 255, 255, .15);
+}
+
+@media (min-width: 48rem) {
+  .menu-tombol {
+    display: none;
+  }
+
+  .nav {
+    display: block;
+    width: auto;
+    background: none;
+  }
+
+  .nav ul {
+    flex-direction: row;
+    padding: 0;
+    gap: .2rem;
+  }
+}
+
+/* Pita ulos: merah - hitam - putih */
+.ulos {
+  height: 8px;
+  background: repeating-linear-gradient(90deg, var(--merah) 0 24px, #111 24px 32px, var(--putih) 32px 36px, #111 36px 44px);
+}
+
+/* ===== Seksi umum ===== */
+.seksi {
+  padding: 2rem 1rem;
+}
+
+.seksi>* {
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.seksi--abu {
+  background: var(--abu);
+}
+
+.seksi h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: var(--biru);
+}
+
+.seksi h3 {
+  font-size: 1.1rem;
+  margin: .8rem 0 .3rem;
+}
+
+/* Placeholder foto: ganti dengan <img src="..." alt="..."> */
+.foto {
+  display: grid;
+  place-items: center;
+  min-height: 11rem;
+  background: var(--putih);
+  border: 2px dashed var(--garis);
+  border-radius: 6px;
+  color: #667;
+  font-size: .9rem;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.foto--kecil {
+  min-height: 7rem;
+  margin: .6rem 0;
+}
+
+.footer {
+  background: var(--biru);
+  color: var(--putih);
+  text-align: center;
+}
+
+.footer p {
+  padding: 1.2rem 1rem;
+  font-size: .9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ===== Halaman terpisah ===== */
+.halaman { min-height: 100vh; display: flex; flex-direction: column; }
+.halaman main { flex: 1; width: 100%; padding-top: 5rem; }
+.nav a[aria-current="page"] { background: rgba(255, 255, 255, .18); color: var(--kuning); }

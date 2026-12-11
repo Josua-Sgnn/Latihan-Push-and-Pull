@@ -1,0 +1,387 @@
+
+/* =====================================
+   RESPONSIVE WEBSITE SMA NEGERI 1 LAGUBOTI
+   ===================================== */
+
+/* Mencegah elemen melewati batas layar */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: clip;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =====================================
+   TABLET DAN MOBILE
+   ===================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+    .header {
+        width: 100%;
+    }
+
+    .header__isi {
+        width: 100%;
+        max-width: 100%;
+        padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo {
+        max-width: calc(100% - 90px);
+        min-width: 0;
+    }
+
+    .logo__gambar {
+        width: 38px;
+        height: auto;
+    }
+
+    .logo__teks {
+        font-size: 18px;
+    }
+
+    .menu-tombol {
+        max-width: 100%;
+        font-size: 13px;
+        padding: 9px 12px;
+    }
+
+    /* NAVIGASI */
+    .nav {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .nav ul {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 0;
+        flex-wrap: wrap;
+    }
+
+    .nav li,
+    .nav a {
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+
+    /* PILIHAN BAHASA */
+    .language-switcher {
+        position: relative;
+        max-width: 100%;
+    }
+
+    .language-dropdown {
+        left: auto;
+        right: 0;
+        max-width: calc(100vw - 24px);
+        box-sizing: border-box;
+        z-index: 1000;
+    }
+
+    .language-dropdown button {
+        max-width: 100%;
+    }
+
+    /* HERO */
+    .hero {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .hero > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .hero__isi {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .hero__isi h1 {
+        max-width: 100%;
+        font-size: clamp(25px, 6vw, 38px);
+        line-height: 1.2;
+        overflow-wrap: break-word;
+    }
+
+    /* PENGUMUMAN */
+    .pengumuman {
+        width: 100%;
+        padding: 30px 16px;
+    }
+
+    .daftar-pengumuman {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .kartu-pengumuman {
+        width: 100%;
+        max-width: 100%;
+        padding: 18px;
+        overflow-wrap: break-word;
+    }
+
+    /* PROFIL DAN INFORMASI */
+    .seksi {
+        width: 100%;
+        padding: 35px 16px;
+    }
+
+    .profil {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .foto,
+    .teks {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .foto img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .teks {
+        overflow-wrap: break-word;
+    }
+
+    .teks ul {
+        padding-left: 22px;
+    }
+
+    /* PROGRAM SEKOLAH */
+    .program {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .kartu {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .foto--kecil img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    /* GALERI */
+    .galeri {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .galeri .foto {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .galeri .foto img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+    /* BERITA */
+    .berita {
+        width: 100%;
+        padding: 35px 16px;
+    }
+
+    .berita__wadah {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .berita__daftar {
+        width: 100%;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .berita__kartu {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .berita__foto img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    .berita__isi {
+        min-width: 0;
+        overflow-wrap: break-word;
+    }
+
+    /* FOOTER */
+    .footer {
+        width: 100%;
+        padding: 20px 15px;
+        text-align: center;
+    }
+
+    /* KALENDER MENGAMBANG */
+    .kalender-float {
+        max-width: calc(100vw - 20px);
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .kalender-toggle {
+        max-width: 100%;
+    }
+
+    .kalender-panel {
+        width: min(340px, calc(100vw - 20px));
+        max-width: calc(100vw - 20px);
+        max-height: 75dvh;
+        overflow-y: auto;
+        right: 0;
+    }
+
+    .kalender-grid {
+        width: 100%;
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+
+    /* POPUP GALERI */
+    .galeri-pop__isi {
+        width: calc(100% - 24px);
+        max-width: 100%;
+        padding: 12px;
+    }
+
+    .galeri-pop__gambar {
+        max-width: 100%;
+        max-height: 75dvh;
+        object-fit: contain;
+    }
+
+    /* INTRO */
+    .intro__kartu {
+        width: calc(100% - 30px);
+        max-width: 100%;
+        padding: 20px;
+    }
+
+}
+
+/* =====================================
+   HP KECIL: MAKSIMAL 480 PX
+   ===================================== */
+
+@media screen and (max-width: 480px) {
+
+    .logo__teks {
+        font-size: 16px;
+    }
+
+    .hero {
+    }
+
+    .hero__isi h1 {
+        font-size: 27px;
+    }
+
+    .seksi h2,
+    .pengumuman h2 {
+        font-size: 23px;
+    }
+
+    .program {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .galeri {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .kartu-pengumuman {
+        padding: 15px;
+    }
+
+    .kalender-toggle {
+        font-size: 12px;
+    }
+
+}
+
+/* =====================================
+   HP SANGAT KECIL: MAKSIMAL 360 PX
+   ===================================== */
+
+@media screen and (max-width: 360px) {
+
+    .header__isi {
+        padding: 10px;
+    }
+
+    .logo__teks {
+        font-size: 14px;
+    }
+
+    .menu-tombol {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .hero__isi h1 {
+        font-size: 24px;
+    }
+
+    .seksi,
+    .pengumuman,
+    .berita {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .galeri {
+        gap: 8px;
+    }
+
+}
