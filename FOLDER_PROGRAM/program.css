@@ -1,0 +1,22 @@
+/* ===== Program ===== */
+.program {
+  display: grid;
+  gap: 1rem;
+}
+
+.kartu {
+  background: var(--putih);
+  border: 1px solid var(--garis);
+  border-radius: 6px;
+  padding: 1rem 1.2rem;
+}
+
+.kartu h3 {
+  margin-top: 0;
+}
+
+@media (min-width: 48rem) {
+  .program {
+    grid-template-columns: 1fr 1fr;
+  }
+}

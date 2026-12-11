@@ -1,0 +1,191 @@
+/* ==========================================================
+   BERITA SEKOLAH - SMA Negeri 1 Laguboti
+   Semua selector diawali .berita agar tidak bentrok dengan
+   style.css. Ubah warna lewat variabel di bawah.
+   ========================================================== */
+
+.berita {
+  --b-ink: #1b2433;
+  --b-redup: #596273;
+  --b-aksen: #a4262c;
+  --b-garis: #e3e6ec;
+  --b-latar: #ffffff;
+  --b-foto: #e9ecf1;
+  --b-radius: 16px;
+
+  background: var(--b-latar);
+  color: var(--b-ink);
+  padding: clamp(3rem, 6vw, 5rem) 1.25rem;
+}
+
+.berita *,
+.berita *::before,
+.berita *::after {
+  box-sizing: border-box;
+}
+
+.berita__wadah {
+  max-width: 1180px;
+  margin-inline: auto;
+}
+
+/* ---------- Kepala seksi ---------- */
+.berita__kepala {
+  max-width: 60ch;
+  margin-bottom: clamp(1.75rem, 4vw, 2.75rem);
+}
+
+.berita__kepala h2 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.berita__kepala h2::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 4px;
+  margin-top: 0.75rem;
+  border-radius: 2px;
+  background: var(--b-aksen);
+}
+
+.berita__kepala p {
+  margin: 0;
+  color: var(--b-redup);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* ---------- Grid kartu ---------- */
+.berita__daftar {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 600px) {
+  .berita__daftar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  .berita__daftar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ---------- Kartu ---------- */
+.berita__kartu {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--b-latar);
+  border: 1px solid var(--b-garis);
+  border-radius: var(--b-radius);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.berita__kartu:hover {
+  transform: translateY(-4px);
+  border-color: transparent;
+  box-shadow: 0 14px 32px rgba(27, 36, 51, 0.14);
+}
+
+/* ---------- Foto ---------- */
+.berita__foto {
+  margin: 0;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--b-foto);
+}
+
+.berita__foto img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.berita__kartu:hover .berita__foto img {
+  transform: scale(1.05);
+}
+
+/* ---------- Isi ---------- */
+.berita__isi {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1.1rem 1.25rem 1.4rem;
+}
+
+.berita__tanggal {
+  color: var(--b-aksen);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.berita__judul {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.berita__judul a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.berita__judul a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+/* Seluruh kartu bisa diklik lewat link judul */
+.berita__judul a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--b-radius);
+}
+
+.berita__judul a:focus-visible {
+  outline: none;
+}
+
+.berita__judul a:focus-visible::after {
+  outline: 3px solid var(--b-aksen);
+  outline-offset: 3px;
+}
+
+.berita__ringkas {
+  margin: 0;
+  color: var(--b-redup);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* ---------- Hormati pengaturan "kurangi gerakan" ---------- */
+@media (prefers-reduced-motion: reduce) {
+
+  .berita__kartu,
+  .berita__foto img {
+    transition: none;
+  }
+
+  .berita__kartu:hover {
+    transform: none;
+  }
+
+  .berita__kartu:hover .berita__foto img {
+    transform: none;
+  }
+}
